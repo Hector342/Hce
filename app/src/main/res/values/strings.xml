@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">HCE Access Card</string>
+    <string name="service_description">Credencial HCE para control de acceso</string>
+    <string name="aid_description">Credencial de acceso</string>
+</resources>
